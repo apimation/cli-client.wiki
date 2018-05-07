@@ -228,16 +228,18 @@ This is how worker folder will look like after configuration:
 
 ![worker folder](static/images/worker%20folder.png)
 
-* Run this command to make sure that test engine worker is successfully started:
+* Run this command to see if worker is running and its current configuration:
 ```
 apimation worker status
 ```
 
-worker status command will print following information:
- 1.  worker version;
- 2.  worker process id;
- 3.  worker connection information;
- 4.  worker settings;
+* Run this command to see all available workers for current project:
+```
+apimation worker list
+```
+
+*NOTE*
+If worker is not available in the returned list output, please check worker log, usually found under worker/logs directory. Contact support if needed.
 
 ## Test execution
 
