@@ -24,7 +24,7 @@ alias apimation="<path to apimation>"
 ```
 
 
-***
+## Test installation
 
  To make sure that apimation cli client successfully installed execute: 
 ```
