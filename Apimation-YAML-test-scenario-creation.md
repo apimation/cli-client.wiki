@@ -248,10 +248,10 @@ details:
     writeVariablesInYamlToFile: string `Path to yaml file to which to write all load test scoped (load test, setup and final test cases) variables` [optional]
     writeVariablesToFile: string `Path to ini type file to which to write all load test scoped (load test, setup and final test cases) variables` [optional]
     asserts: `List of performance type assertions` [optional]
-        -   type: string ("latency"|"wait"|"requestrate"|"requestcount"|"all200")
-            metric: string ("max"|"mean"|"50th"|"95th"|"99th"|"total")
+        -   type: string ("latency"|"wait"|"requestrate"|"requestcount"|"status")
+            metric: string ("max"|"mean"|"50th"|"95th"|"99th"|"total"|status code)
             operator: ("eq"|"ne"|"gt"|"lt"|"ge"|"le"|"regex") `operator values, defaults to 'le' less than or equals`
-            expected: (string|int|bool) `Latency,wait types: duration in milliseconds(ms), seconds(s) or minutes(m); requestrate and requestcount types: int; all200 type: bool`
+            expected: (string|int) `Latency,wait types: duration in milliseconds(ms), seconds(s) or minutes(m); requestrate and requestcount types: int; status type: int(response count)`
 
 ```
 ### Example
@@ -296,10 +296,10 @@ details:
     maxIdleConnections: int `Number of maximum idle connections` [optional] `500 by default`
     httpTimeout: string `HTTP timeout for each request, example: 30s` [optional] `30s by default`
     asserts: `List of performance type assertions` [optional]
-        -   type: string ("latency"|"wait"|"requestrate"|"requestcount"|"all200")
-            metric: string ("max"|"mean"|"50th"|"95th"|"99th"|"total")
+        -   type: string ("latency"|"wait"|"requestrate"|"requestcount"|"status")
+            metric: string ("max"|"mean"|"50th"|"95th"|"99th"|"total"|status code)
             operator: ("eq"|"ne"|"gt"|"lt"|"ge"|"le"|"regex") `operator values, defaults to 'le' less than or equals`
-            expected: (string|int|bool) `Latency,wait types: duration in milliseconds(ms), seconds(s) or minutes(m); requestrate and requestcount types: int; all200 type: bool`
+            expected: (string|int) `Latency,wait types: duration in milliseconds(ms), seconds(s) or minutes(m); requestrate and requestcount types: int; status type: int(response count)`
 ```
 
 ### Example
