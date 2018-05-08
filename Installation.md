@@ -7,21 +7,11 @@ First apimation installation:
 ```
 brew tap apimation/brew-taps https://github.com/apimation/brew-taps.git && brew install apimation
 ```
-
-Upgrade apimation installation:  
-```
-brew update && brew upgrade apimation
-```
-
 ***
 
-To update installed Apimation CLI client execute: 
+Upgrade apimation:  
 ```
-brew update
-```
- and then:
-```
-brew upgrade apimation
+brew update && brew upgrade apimation
 ```
 
 ## Binary installation
