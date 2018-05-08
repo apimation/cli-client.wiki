@@ -3,19 +3,14 @@
 Apimation team offer Apimation CLI client - test management and execution tool. Apimation CLI client installation is simple and should only take a few minutes. To execute Apimation CLI client, you will need to run commands from a  command prompt(Windows) or a terminal(Linux, OSX). 
 ## Brew installation
 [Brew](https://brew.sh/) is the easiest way to start using apimation CLI client.     
-First, register apimation brew tap:
+First apimation installation:
 ```
-brew tap apimation/brew-taps https://github.com/apimation/brew-taps.git
-```
-
- Then update brew tap:  
-```
-brew update
+brew tap apimation/brew-taps https://github.com/apimation/brew-taps.git && brew install apimation
 ```
 
- Finally, you need to install latest apimation version:
+Upgrade apimation installation:  
 ```
-brew install apimation
+brew update && brew upgrade apimation
 ```
 
 ***
