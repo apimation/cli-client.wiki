@@ -5,7 +5,7 @@
   * [Introduction][introduction]
   * [Brew Installation][brewInstallation]
   * [Binary Installation][binaryInstallation]
-* [Get started][accountCreationAndProjectSetup]
+* [Get started][getStarted]
   * [Create apimation account and project][createApimationAccountAndProject]
   * [Restore apimation project using existing account][restoreApimationProjectUsingExistingAccount]
   * [Create YAML test assets][createYAMLTestAssets]
@@ -13,6 +13,7 @@
     * [Create test case][createTestCase]     
     * [Create test set][createTestSet]     
   * [Start test engine worker][startTestEngineWorker]
+  * [Test execution][testExecution]
 * [Apimation cli client commands][apimationCliClientCommands]
   * [Commands][commands]
   * [Global flags][globalFlags]
@@ -32,11 +33,12 @@
 
 [home]: Home
 [installation]: Installation
-[accountCreationAndProjectSetup]: Account-creation-and-project-setup
-[restoreApimationProjectUsingExistingAccount]: Account-creation-and-project-setup#restore-apimation-project-using-existing-account
-[createApimationAccountAndProject]: Account-creation-and-project-setup#create-apimation-account-and-project
-[createYAMLTestAssets]: Account-creation-and-project-setup#create-yaml-test-assets
-[startTestEngineWorker]: Account-creation-and-project-setup#start-test-engine-worker
+[getStarted]: Get-started
+[restoreApimationProjectUsingExistingAccount]: Get-started#restore-apimation-project-using-existing-account
+[createApimationAccountAndProject]: Get-started#create-apimation-account-and-project
+[createYAMLTestAssets]: Get-started#create-yaml-test-assets
+[startTestEngineWorker]: Get-started#start-test-engine-worker
+[testExecution]: Get-started#test-execution
 [apimationCliClientCommands]: Apimation-cli-client-commands
 [commands]: Apimation-cli-client-commands#commands
 [globalFlags]: Apimation-cli-client-commands#global-flags
