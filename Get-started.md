@@ -223,6 +223,11 @@ To start worker you will need worker access token which you can get by contactin
 1. Easiest way to do so when you just need one worker is by using `--auto` or `-a` on any `apimation run` commands
 2. If you want manual control over the worker you can use:
 ```
+apimation worker -h
+```
+To manually start the worker with `worker` subcommand use:
+
+```
 apimation worker start
 ```
 3. To start a worker separate from the CLI you can download the binary found [here](https://github.com/apimation/testEngineWorker/releases/latest)
