@@ -216,19 +216,29 @@ cases:
 Please see full description of teste set creation [here](Apimation-YAML-test-scenario-creation#test-set-test-suite) 
 
 ## Start test engine worker
-Test engine worker is component which will execute your tests. Worker runs last synchronized tests from apimation cloud. It does not rely on place where the tests are located and can be started on other machine. 
+Test engine worker is component which will execute your tests. It can be started on a different machine than the one where cli client was started. It is possible to start more than one worker with same configuration as well. 
 To start worker you will need worker access token which you can get by contacting us at dev@apimation.com
-* When worker access token is received we can start it by typing this command: 
+
+There are 3 ways to start a test engine worker:
+1. Easiest way to do so when you just need one worker is by using `--auto` or `-a` on any `apimation run` commands
+2. If you want manual control over the worker you can use:
 ```
-apimation worker start 
+apimation worker start
 ```
-After executing this command apimation cli client will ask you to insert worker access token. 
+3. To start a worker separate from the cli you can download the binary found here:
+https://github.com/apimation/testEngineWorker/releases/latest
+refer to help manual to configure the worker:
+```
+testEngineWorker -h
+```
+
+On first use of apimation cli client it will ask you to insert worker access token. 
 When worker access token is set apimation will create worker configuration. 
-This is how worker folder will look like after configuration:
+This is how worker directory will look like after configuration:
 
 ![worker folder](static/images/worker%20folder.png)
 
-* Run this command to see if worker is running and its current configuration:
+* For manual worker you run this command to see if worker is running and its current configuration:
 ```
 apimation worker status
 ```
