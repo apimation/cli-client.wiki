@@ -225,9 +225,9 @@ To start worker you will need worker access token which you can get by contactin
 ```
 apimation worker start
 ```
-3. To start a worker separate from the cli you can download the binary found here:
-https://github.com/apimation/testEngineWorker/releases/latest
-refer to help manual to configure the worker:
+3. To start a worker separate from the cli you can download the binary found [here](https://github.com/apimation/testEngineWorker/releases/latest)
+
+* Refer to help manual to configure the worker:
 ```
 testEngineWorker -h
 ```
@@ -253,7 +253,7 @@ If worker is not available in the returned list output, please check worker log,
 
 ## Test execution
 
-**NB! Make sure you have read [Test Engine Worker][Get-started#start-test-engine-worker] section before continuing**
+**NB! Make sure you have read [Test Engine Worker](Get-started#start-test-engine-worker) section before continuing**
 
 * Deploy your first test assets to apimation cloud, this will serve as a backup and as your stable test platform:
 ```
