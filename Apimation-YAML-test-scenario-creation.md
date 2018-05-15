@@ -47,6 +47,8 @@ casedetails: `Case details is a dictionary which holds all the test case data`
             listInPositions: `Dictionary with apimation variables with list of values and each of them will be used for each loop iteration`
                 (varname:string): [(varvalue:string),...]
                 ...
+            variableInPositions: `Dictionary with apimation variables with apimation variable as a value that represents a json list or a list variable from grep feature`
+                (varname:string): (variable:string)
         -   ...
     defaultCollection: string `Name of default collection for all steps for loading`
     steps: `List of test case steps defined. Use environment, case variables and/or function calls if needed. For example in url value: $api/books/$id`
@@ -75,6 +77,9 @@ casedetails:
         $assertAge: [37
                      27,
                      34]
+      variableInPositions:
+        $roleID:   $roleIDList,
+        $roleRate: $roleRateList
   steps:
     - name: GET $userRole
       collection:
