@@ -6,8 +6,8 @@ To start using apimation you need to create user account and apimation project. 
 apimation user create --email <your@email> --project <project name>
 ```
 
-After executing this command apimation cli client will ask you to set password for your account. 
-When password is set up apimation cli client will create project files and generate client token. 
+After executing this command apimation CLI client will ask you to set password for your account. 
+When password is set up apimation CLI client will create project files and generate client token. 
 This is how project hierarchy will look like after project file generation: 
 
 
@@ -21,7 +21,7 @@ If this is not your first date with apimation you can restore your project by ex
 apimation restore --project <project name>
 ```
 
-Apimation cli client will ask you to sign into your account. After successful sign in, apimation cli client will restore your project.  
+Apimation CLI client will ask you to sign into your account. After successful sign in, apimation CLI client will restore your project.  
 
 ## Create [YAML](http://yaml.org/) test assets
 All apimation test assets are defined in user readable YAML definitions.
@@ -216,7 +216,7 @@ cases:
 Please see full description of teste set creation [here](Apimation-YAML-test-scenario-creation#test-set-test-suite) 
 
 ## Start test engine worker
-Test engine worker is component which will execute your tests. It can be started on a different machine than the one where cli client was started. It is possible to start more than one worker with same configuration as well. 
+Test engine worker is component which will execute your tests. It can be started on a different machine than the one where CLI client was started. It is possible to start more than one worker with same configuration as well. 
 To start worker you will need worker access token which you can get by contacting us at dev@apimation.com
 
 **There are 3 ways to start a test engine worker:**
@@ -225,14 +225,14 @@ To start worker you will need worker access token which you can get by contactin
 ```
 apimation worker start
 ```
-3. To start a worker separate from the cli you can download the binary found [here](https://github.com/apimation/testEngineWorker/releases/latest)
+3. To start a worker separate from the CLI you can download the binary found [here](https://github.com/apimation/testEngineWorker/releases/latest)
 
 * Refer to help manual to configure the worker:
 ```
 testEngineWorker -h
 ```
 
-On first use of apimation cli client it will ask you to insert worker access token. 
+On first use of apimation CLI client it will ask you to insert worker access token. 
 When worker access token is set apimation will create worker configuration. 
 This is how worker directory will look like after configuration:
 
@@ -249,6 +249,7 @@ apimation worker list
 ```
 
 **NOTE**
+
 If worker is not available in the returned list output, please check worker log, usually found under worker/logs directory. Contact support if needed.
 
 ## Test execution
@@ -261,6 +262,9 @@ If worker is not available in the returned list output, please check worker log,
 ```
 
 **Apimation CLI client provides several options to execute test** 
+```
+apimation run -h
+```
 * To run tests set with multiple test cases you need execute following command:
 ```
 apimation run set <set name> -e <environment name> [--auto]
@@ -273,8 +277,8 @@ apimation run case <case name> -e <environment name> [--auto]
 ```
 apimation run load <load test name> -e <environment name> [--auto]
 ```
-When test run is done apimation cli client will print HTML link which contains test run results.
+When test run is done apimation CLI client will print HTML link which contains test run results.
 
-Please see the description of apimation cli client commands [wiki page](Apimation-cli-client-commands) for more information.
+Please see the description of apimation CLI client commands [wiki page](Apimation-cli-client-commands) for more information.
 
 [Back to top](Get-started#create-apimation-account-and-project)
