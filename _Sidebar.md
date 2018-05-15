@@ -5,7 +5,7 @@
   * [Introduction][introduction]
   * [Brew Installation][brewInstallation]
   * [Binary Installation][binaryInstallation]
-* [Account creation and project setup][accountCreationAndProjectSetup]
+* [Get started][accountCreationAndProjectSetup]
   * [Create apimation account and project][createApimationAccountAndProject]
   * [Restore apimation project using existing account][restoreApimationProjectUsingExistingAccount]
   * [Create YAML test assets][createYAMLTestAssets]
