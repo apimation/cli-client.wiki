@@ -219,7 +219,7 @@ Please see full description of teste set creation [here](Apimation-YAML-test-sce
 Test engine worker is component which will execute your tests. It can be started on a different machine than the one where cli client was started. It is possible to start more than one worker with same configuration as well. 
 To start worker you will need worker access token which you can get by contacting us at dev@apimation.com
 
-There are 3 ways to start a test engine worker:
+**There are 3 ways to start a test engine worker:**
 1. Easiest way to do so when you just need one worker is by using `--auto` or `-a` on any `apimation run` commands
 2. If you want manual control over the worker you can use:
 ```
@@ -248,30 +248,33 @@ apimation worker status
 apimation worker list
 ```
 
-*NOTE*
+**NOTE**
 If worker is not available in the returned list output, please check worker log, usually found under worker/logs directory. Contact support if needed.
 
 ## Test execution
 
-* Once worker is started you need to synchronize your test assets with apimation cloud:
+**NB! Make sure you have read [Test Engine Worker][Get-started#start-test-engine-worker] section before continuing**
+
+* Deploy your first test assets to apimation cloud, this will serve as a backup and as your stable test platform:
 ```
   apimation deploy
 ```
-Apimation CLI client provides several options to execute test. 
+
+**Apimation CLI client provides several options to execute test** 
 * To run tests set with multiple test cases you need execute following command:
 ```
-apimation run set <set name> -e <environment name>
+apimation run set <set name> -e <environment name> [--auto]
 ```
 * By executing this command you can run single test case: 
 ```
-apimation run case <case name> -e <environment name>
+apimation run case <case name> -e <environment name> [--auto]
 ```
 * To run load test execute:
 ```
-apimation run load <load test name> -e <environment name>
+apimation run load <load test name> -e <environment name> [--auto]
 ```
 When test run is done apimation cli client will print HTML link which contains test run results.
 
 Please see the description of apimation cli client commands [wiki page](Apimation-cli-client-commands) for more information.
 
-[Back to top](Account-creation-and-project-setup#create-apimation-account-and-project)
+[Back to top](Get-started#create-apimation-account-and-project)
