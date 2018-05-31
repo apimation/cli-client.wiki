@@ -58,6 +58,6 @@
 [introduction]: Installation#introduction
 [brewInstallation]: Installation#brew-installation
 [binaryInstallation]: Installation#binary-installation
-[createTestStep]: Account-creation-and-project-setup#create-test-step
-[createTestCase]: Account-creation-and-project-setup#create-test-case
-[createTestSet]: Account-creation-and-project-setup#create-test-set
+[createTestStep]: Get-started#create-test-step
+[createTestCase]: Get-started#create-test-case
+[createTestSet]: Get-started#create-test-set
