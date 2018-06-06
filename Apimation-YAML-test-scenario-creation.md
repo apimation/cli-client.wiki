@@ -103,6 +103,7 @@ test: step `mandatory property key and constant value to define the test yaml ty
 name: string `Name label of test step`
 collection:
     name: string `Name label of collection to which the step belongs (like a category)`
+exitOnFail: bool `Set to true if test case execution needs to be stopped after this step failure`
 method: string("GET"|"POST"|"PUT"|"DELETE"|"HEAD"|"OPTIONS") `http method for the http request, if not set GET is default`
 url: string `URL value for http request`
 type: ("x-www-form-urlencoded"|"form-data"|"raw"|"binary"|"assert"|"system-cmd") `Type of step, mandatory for POST method; For non-http request steps: use 'assert' to test string/int/float assertions; use 'system-cmd' to be able to use shell scripts or system commands in 'body' property of step definition`
