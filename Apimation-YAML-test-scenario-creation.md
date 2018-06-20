@@ -168,6 +168,7 @@ append: boolean `false by default, set to true if given step properties need not
 ```
 ### Example
 ```yaml
+test: step
 name: GET $userRole
 collection:
   name: user
