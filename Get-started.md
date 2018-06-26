@@ -1,3 +1,8 @@
+## Get invited to an existing apimation project
+Ask anyone of your team members who already have apimation account to invite you: 
+```
+apimation invite <your@email>
+```
 
 ## Create apimation account and project 
 To start using apimation you need to create user account and apimation project. This is necessary to create tests asset backup and make test management easiest. 
