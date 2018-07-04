@@ -270,28 +270,32 @@ If worker is not available in the returned list output, please check worker log,
 
 **NB! Make sure you have read [Test Engine Worker](Get-started#start-test-engine-worker) section before continuing**
 
-* Deploy your first test assets to apimation cloud, this will serve as a backup and as your stable test platform:
+* Deploy your first test assets to apimation cloud, this will serve as your backup and as your stable test platform:
 ```
   apimation deploy
 ```
 
-**Apimation CLI client provides several options to execute test** 
+**Apimation CLI client provides several options to execute tests** 
 ```
 apimation run -h
 ```
+
+When using run commands with default options the tests will always run in the state that they are saved on the apimation cloud. For local or branch tests please use `-l`,`--local` flag if you are testing local or branch changes.
+
 * To run tests set with multiple test cases you need execute following command:
 ```
-apimation run set <set name> -e <environment name> [--auto]
+apimation run set <set name> -e <environment name> [--auto --local]
 ```
 * By executing this command you can run single test case: 
 ```
-apimation run case <case name> -e <environment name> [--auto]
+apimation run case <case name> -e <environment name> [--auto --local]
 ```
 * To run load test execute:
 ```
-apimation run load <load test name> -e <environment name> [--auto]
+apimation run load <load test name> -e <environment name> [--auto --local]
 ```
 When test run is done apimation CLI client will print HTML link which contains test run results.
+
 
 Please see the description of apimation CLI client commands [wiki page](Apimation-cli-client-commands) for more information.
 
