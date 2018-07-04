@@ -5,14 +5,18 @@ apimation invite <your@email>
 ```
 
 ## Create apimation account and project 
-To start using apimation you need to create user account and apimation project. This is necessary to create tests asset backup and make test management easiest. 
-* To create user and project just run this command: 
+To start using apimation you need to create you user account and apimation project. This is necessary for test execution and test asset management.
+
+Before executing this command we recommend that you create a directory for your test project. Say `user_tests`.
+* Now create a user by providing your email and setting the project name: 
 ```
 apimation user create --email <your@email> --project <project name>
 ```
 
-After executing this command apimation CLI client will ask you to set password for your account. 
-When password is set up apimation CLI client will create project files and generate client token. 
+After executing this command apimation CLI client will ask you to set the password for your account. 
+When password is set apimation CLI client will create project files and generate client token which will be used for any further access and test execution authorization. 
+
+
 This is how project hierarchy will look like after project file generation: 
 
 
