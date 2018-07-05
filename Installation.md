@@ -16,7 +16,7 @@ brew update && brew upgrade apimation
 
 ## Binary installation
 
-* To start using Apimation CLI client from binaries you need to [Download](https://github.com/dlocmelis/apimation-cli-client/releases/latest) it. 
+* To start using Apimation CLI client from binaries you need to [Download](https://github.com/apimation/cli-client/releases/latest) it. 
 
 We recommend to create an alias for CLI client, like in this example:
 ```
