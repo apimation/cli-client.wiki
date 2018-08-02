@@ -27,7 +27,9 @@ $genUUID4()
 `\$epochTimeInSeconds\(\)` - return current time in Unix, epoch format (in seconds)      
 `\$dateToEpoch\((.*?)\)` - convert date to epoch, date string as argument    
 `\$jwtValidate\(([\w$]*?)[,\)]([\w$]*)\)*` - JWT (jason web token) validation       
-`\$len\((.*?)\)` - return length of a json array saved in apimation variable      
+`\$len\((.*?)\)` - return length of a json array saved in apimation variable
+`\$replace\((.*?),(.*?),(.*?)\)` - replace substring in content with desired substitution
+`\$unescapeHtml\((.*?)\)` - unescape HTML characters from content     
 
 **Example:**   
 ```yaml
@@ -35,6 +37,8 @@ $epochTimeInSeconds()
 $dateToEpoch(2006-01-02T15:04:05.000Z)
 $jwtValidate($jwtString, $hmacSecretString)
 $len($jsonList)
+$replace(Men are from Mars, Men, Women) -> Women are from Mars
+$unescapeHtml(&lt;html&gt;&lt;/html&gt;) -> <html></html>
 ```
 # Request specific data manipulation        
 **Description:**    
