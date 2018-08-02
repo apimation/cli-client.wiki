@@ -24,11 +24,16 @@ $genUUID4()
 # Data manipulation     
 **Description:**    
 
-`\$epochTimeInSeconds\(\)` - return current time in Unix, epoch format (in seconds)      
+`\$epochTimeInSeconds\(\)` - return current time in Unix, epoch format (in seconds) 
+     
 `\$dateToEpoch\((.*?)\)` - convert date to epoch, date string as argument    
-`\$jwtValidate\(([\w$]*?)[,\)]([\w$]*)\)*` - JWT (jason web token) validation       
+
+`\$jwtValidate\(([\w$]*?)[,\)]([\w$]*)\)*` - JWT (jason web token) validation 
+      
 `\$len\((.*?)\)` - return length of a json array saved in apimation variable
+
 `\$replace\((.*?),(.*?),(.*?)\)` - replace substring in content with desired substitution
+
 `\$unescapeHtml\((.*?)\)` - unescape HTML characters from content     
 
 **Example:**   
