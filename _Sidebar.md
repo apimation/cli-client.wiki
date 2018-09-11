@@ -26,6 +26,7 @@
   * [Test step][testStep]
   * [Simulation load test][simulationLoadTest]
   * [Constant load test][constantLoadTest]
+  * [Increment load test][incrementLoadTest]
 * [Apimation functions][apimationFunctions]
   * [Data generation][dataGeneration]
   * [Data manipulation][dataManipulation]
@@ -51,6 +52,7 @@
 [testStep]: Apimation-YAML-test-scenario-creation#test-step
 [simulationLoadTest]: Apimation-YAML-test-scenario-creation#simulation-load-test
 [constantLoadTest]: Apimation-YAML-test-scenario-creation#constant-load-test
+[incrementLoadTest]: Apimation-YAML-test-scenario-creation#increment-load-test
 [apimationFunctions]: Apimation-functions
 [dataGeneration]: Apimation-functions#data-generation
 [dataManipulation]: Apimation-functions#data-manipulation
