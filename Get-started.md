@@ -170,7 +170,7 @@ You also can generate test case with defined type using flag `-t` or `--type`:
 apimation generate case <case name> -t <type name> -f <feature name>
 ```
 
-Available test case types: functional, simulationLoad and constantLoad.         
+Available test case types: functional, simulationLoad, constantLoad and incrementLoad.         
 
   2. Create <case name>.yaml file in cases folder with following content: 
 ```yaml
