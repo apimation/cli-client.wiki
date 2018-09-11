@@ -358,7 +358,7 @@ details:
     testCase: Login
     environment: Staging 
     startRPS: 100
-    maxDuration: 20s
+    maxDuration: 1m
     incrementRPS: 10
     incrementInterval: 1s
     warmUp: 1s
