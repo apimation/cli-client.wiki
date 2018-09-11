@@ -315,7 +315,7 @@ test: load
 name: constantLoginLoadTest
 loadtype: constant
 details:
-    testcase: Login
+    testCase: Login
     environment: Staging 
     rate: 1
     duration: 60s
@@ -331,7 +331,8 @@ details:
 # Increment load test 
 ### Description
 
-Increment load tests run on principle that all requests that are defined in the test case and set as property 'testCase' will be run in loop at a incrementing request rate 'startRPS' and 'incrementRPS' per increment interval set as property 'incrementInterval' for duration of time that is set as property 'maxDuration' or until fail.
+The goal of increment load tests is to find the point of failure at certain request rate. 
+Increment load tests run on the principle that all requests that are defined in the test case which is set as 'testCase' will be run in multiple parallel threads. Execution starts with initial request rate set as 'startRPS' and continues for the duration of warm-up time set as 'warmUP'. It is followed by regular request rate increase which is defined as request rate increments set as 'incrementRPS' per time interval set as 'incrementInterval'. Request rate increase proceeds until first failure or maximum duration timeout set as 'maxDuration' has been reached.
 
 ```yaml
 test: load `mandatory property key and constant value to define the test yaml type as test load`
@@ -351,10 +352,10 @@ details:
 ### Example
 ```yaml
 test: load
-name: constantLoginLoadTest
-loadtype: constant
+name: incrementLoginLoadTest
+loadtype: increment
 details:
-    testcase: Login
+    testCase: Login
     environment: Staging 
     startRPS: 100
     maxDuration: 20s
