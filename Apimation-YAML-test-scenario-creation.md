@@ -322,11 +322,45 @@ details:
     workerType: loc
     maxIdleConnections: 400
     httpTimeout: 25s
-    distribution: random
     asserts:
       - type: latency
         metric: 50th
         operator: lt
         expected: 5s
 ```
+# Increment load test 
+### Description
+
+Increment load tests run on principle that all requests that are defined in the test case and set as property 'testCase' will be run in loop at a incrementing request rate 'startRPS' and 'incrementRPS' per increment interval set as property 'incrementInterval' for duration of time that is set as property 'maxDuration' or until fail.
+
+```yaml
+test: load `mandatory property key and constant value to define the test yaml type as test load`
+name: string `Name label of test load case`
+loadtype: "increment"
+details:
+    testCase: string `Name of test case for load scenario that is defined under project scope`
+    environment: string `Name of default environment for load test execution` [optional]
+    startRPS: int `Requests per second, load rate at test start`
+    maxDuration: string `Max duration of increment load test in seconds(s), minutes(m), hours(h) - 10s, 10m, 1h`
+    incrementRPS: int `Added requests per second, every increment interval`
+    incrementInterval: string `Increment RPS increase time in seconds(s), minutes(m), hours(h) - 10s, 10m, 1h`
+    warmUp: string `Execution time with start RPS in seconds(s), minutes(m), hours(h) - 10s, 10m, 1h`
+    workerType: string `Worker type that are setup for the load test`
+```
+
+### Example
+```yaml
+test: load
+name: constantLoginLoadTest
+loadtype: constant
+details:
+    testcase: Login
+    environment: Staging 
+    startRPS: 100
+    maxDuration: 20s
+    incrementRPS: 10
+    incrementInterval: 1s
+    warmUp: 1s
+    workerType: loc
+ ```
 [Back to top](Apimation-YAML-test-scenario-creation#test-environment)
